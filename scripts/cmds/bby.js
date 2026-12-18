@@ -16,14 +16,14 @@ const mahmud = [
 ];
 
 const baseApiUrl = async () => {
-    const base = await axios.get("https://raw.githubusercontent.com/aura-mahmud/HINATA/main/baseApiUrl.json");
+    const base = await axios.get("https://raw.githubusercontent.com/true-mahmud/HINATA/main/baseApiUrl.json");
     return base.data.mahmud;
 };
 
 module.exports.config = {
     name: "baby",
     aliases: ["bby", "bbu", "jan", "janu", "wifey", "bot", "xypher", "xypho"],
-    version: "7.0.8",
+    version: "11.0.8",
     author: "MahMUD",
     countDown: 0,
     role: 0,
@@ -190,7 +190,7 @@ module.exports.onChat = async ({ api, event }) => {
                 "গোলাপ ফুল এর জায়গায় আমি দিলাম তোমায় রিপ্লাই😉",
                 "বলো কি বলবা, সবার সামনে বলবা নাকি?🤭🤏",
                 "𝗜 𝗹𝗼𝘃𝗲 𝘆𝗼𝘂__😘😘",
-                "𝗕𝗯𝘆 𝗕𝗯𝘆 না করে আমার বস মানে, SaKiB ,SaKiB ও তো করতে পারো😑?",
+                "𝗕𝗯𝘆 𝗕𝗯𝘆 না করে আমার বস মানে, SaKiB ,SaKiB ও তো করতে পারো😑??",
                 "আমার সোনার বাংলা, তারপরে লাইন কি? 🙈",
                 "🍺 এই নাও জুস খাও..!𝗕𝗯𝘆 বলতে বলতে হাপায় গেছো না 🥲",
                 "হটাৎ আমাকে মনে পড়লো 🙄",
